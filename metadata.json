@@ -1,0 +1,9 @@
+
+{
+  "name": "GreenBits – Modern Agriculture",
+  "description": "GreenBits is a vibrant, modern platform for smart agriculture, featuring interactive video demos and community engagement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
